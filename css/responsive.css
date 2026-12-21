@@ -1,0 +1,142 @@
+/* ==========================================================
+   responsive.css — breakpoints (desktop-first, loaded last)
+   1024 tablet landscape · 768 tablet · 560 phone · 360 small phone
+   ========================================================== */
+
+@media (max-width: 1024px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --nav-h: 56px;
+    }
+
+    /* Row 1: logo + actions · Row 2: scrollable tabs */
+    .navbar-inner {
+        justify-content: space-between;
+        gap: var(--space-2);
+    }
+
+    .nav-links {
+        order: 3;
+        flex: 0 0 100%;
+        margin-inline: calc(var(--gutter) * -1);
+        padding: 0 var(--gutter) var(--space-1);
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+        .nav-links::-webkit-scrollbar {
+            display: none;
+        }
+
+    .hero {
+        border-radius: var(--radius);
+    }
+
+    .steps {
+        margin-top: var(--space-6);
+    }
+}
+
+@media (max-width: 560px) {
+    .logo {
+        font-size: 17px;
+        gap: 6px;
+    }
+
+    .nav-actions {
+        gap: var(--space-2);
+    }
+
+    .lang-box {
+        padding: 0 10px;
+    }
+
+    .lang-icon {
+        display: none;
+    }
+
+    .lang-select {
+        max-width: 76px;
+        font-size: 12px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        margin-bottom: var(--space-5);
+    }
+
+    .stat-item {
+        padding: var(--space-3) var(--space-2);
+    }
+
+        .stat-item span {
+            font-size: 12.5px;
+        }
+
+    .grid-3,
+    .steps-grid {
+        gap: var(--space-4);
+    }
+
+    /* Forms: single column, full-width submit buttons */
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid .btn,
+    .form-stack .btn,
+    .external-survey .btn {
+        width: 100%;
+    }
+
+    .survey-stats {
+        flex-direction: column;
+    }
+
+    .alert {
+        padding: var(--space-4);
+    }
+
+    .changelog-list {
+        padding-inline-start: 30px;
+    }
+
+        .changelog-list::before {
+            inset-inline-start: 9px;
+        }
+
+        .changelog-list li {
+            padding: var(--space-3) var(--space-4);
+        }
+
+            .changelog-list li::before {
+                inset-inline-start: -30px;
+                width: 20px;
+                height: 20px;
+                font-size: 11px;
+            }
+}
+
+@media (max-width: 360px) {
+    .logo {
+        font-size: 15px;
+    }
+
+    .badge {
+        font-size: 12px;
+    }
+}
+
+/* Short landscape phones: don't waste vertical space on the hero */
+@media (max-height: 480px) and (orientation: landscape) {
+    .hero {
+        padding-block: var(--space-5);
+    }
+}
