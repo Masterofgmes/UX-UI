@@ -16,8 +16,18 @@
             if (targetSection) {
                 targetSection.classList.remove("hidden");
             }
+
+            // تمييز التبويب النشط في القائمة
+            document.querySelectorAll(".nav-links .tab-link").forEach((l) => {
+                l.classList.toggle("active", l.getAttribute("data-target") === targetId);
+            });
+            window.scrollTo({ top: 0, behavior: "smooth" });
         });
     });
+
+    // تمييز تبويب الرئيسية عند التحميل
+    const firstTab = document.querySelector('.nav-links .tab-link[data-target="home"]');
+    if (firstTab) firstTab.classList.add("active");
 
     // تبديل الوضع الليلي / النهاري
     const themeToggle = document.getElementById("themeToggle");
