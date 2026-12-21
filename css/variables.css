@@ -7,6 +7,7 @@
     /* Brand */
     --primary: #0a2540;
     --primary-2: #134074;
+    --nav-bg: rgba(10, 37, 64, 0.95);
     --accent: #0b8a5f;
     --accent-hover: #086f4d;
     --accent-text: #0b8a5f;
@@ -61,6 +62,7 @@
 html.dark {
     --primary: #07111f;
     --primary-2: #0e2744;
+    --nav-bg: rgba(7, 17, 31, 0.95);
     --accent-text: #4fd1a5;
     --bg: #070e1a;
     --surface: #0f1b2d;
