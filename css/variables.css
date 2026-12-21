@@ -1,0 +1,77 @@
+/* ==========================================================
+   variables.css — design tokens (colors, spacing, radius, shadow)
+   Change the palette here and the whole site follows.
+   ========================================================== */
+
+:root {
+    /* Brand */
+    --primary: #0a2540;
+    --primary-2: #134074;
+    --accent: #0b8a5f;
+    --accent-hover: #086f4d;
+    --accent-text: #0b8a5f;
+    --gold: #c9a24b;
+    --gold-soft: #e8cd8c;
+
+    /* Sector colors */
+    --c-agri: #16a34a;
+    --c-textile: #2563eb;
+    --c-food: #d97706;
+
+    /* Surfaces & text */
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --surface-2: #eff3f8;
+    --text: #0b1b2b;
+    --muted: #566677;
+    --border: #dde4ec;
+    --ring: rgba(11, 138, 95, 0.35);
+
+    /* Spacing scale (8px base) */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+
+    /* Shape */
+    --radius-sm: 10px;
+    --radius: 16px;
+    --radius-lg: 24px;
+
+    /* Elevation */
+    --shadow-sm: 0 1px 2px rgba(10, 37, 64, 0.06);
+    --shadow: 0 10px 30px -12px rgba(10, 37, 64, 0.18);
+    --shadow-lg: 0 24px 50px -20px rgba(10, 37, 64, 0.3);
+
+    /* Type */
+    --font: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+
+    /* Layout */
+    --container: 1120px;
+    --gutter: clamp(16px, 4vw, 28px);
+    --nav-h: 64px;
+
+    color-scheme: light;
+}
+
+html.dark {
+    --primary: #07111f;
+    --primary-2: #0e2744;
+    --accent-text: #4fd1a5;
+    --bg: #070e1a;
+    --surface: #0f1b2d;
+    --surface-2: #14243a;
+    --text: #eef3f9;
+    --muted: #9db0c5;
+    --border: #1d3250;
+    --ring: rgba(79, 209, 165, 0.35);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+    --shadow-lg: 0 24px 50px -20px rgba(0, 0, 0, 0.75);
+
+    color-scheme: dark;
+}
