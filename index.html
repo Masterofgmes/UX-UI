@@ -2,182 +2,225 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="النيل للتصدير الدولي — نربط المنتجات المصرية عالية الجودة بالأسواق العالمية. تصفح القطاعات واطلب عرض سعر في أقل من دقيقة." />
+    <meta name="theme-color" content="#0a2540" />
     <title>النيل للتصدير الدولي | UX/UI</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <noscript><style>.tab-section.hidden { display: block !important; }</style></noscript>
+
+    <!-- Runs before first paint so the saved theme doesn't flash -->
+    <script src="js/theme.js"></script>
 </head>
 <body>
+    <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+
     <header class="navbar">
-        <div class="logo"><div class="lang-box" title="اختر اللغة">
-    <span class="lang-icon">🌐</span>
-    <select id="langSelect" class="lang-select">
-        <option value="ar">العربية (AR)</option>
-        <option value="en">English (EN)</option>
-        <option value="fr">Français (FR)</option>
-        <option value="de">Deutsch (DE)</option>
-    </select>
-</div>🌍 النيل <span>للتصدير الدولي</span></div>
-        <nav class="nav-links">
-            <a href="#" class="tab-link" data-target="home">الرئيسية</a>
-            <a href="#" class="tab-link" data-target="products">المنتجات</a>
-            <a href="#" class="tab-link" data-target="quote">طلب عرض سعر</a>
-            <a href="#" class="tab-link" data-target="changelog">التحسينات المنفذة</a>
-            <a href="#" class="tab-link" data-target="survey">الاستبيان</a>
-        </nav>
-        <button id="themeToggle" class="theme-btn" title="تبديل المظهر">🌙</button>
+        <div class="navbar-inner">
+            <a class="logo" href="#home"><span aria-hidden="true">🌍</span><b class="logo-text" dir="rtl">النيل <span>للتصدير الدولي</span></b></a>
+
+            <nav class="nav-links" aria-label="القائمة الرئيسية">
+                <a href="#home" data-tab="home" data-i18n="nav.home">الرئيسية</a>
+                <a href="#products" data-tab="products" data-i18n="nav.products">المنتجات</a>
+                <a href="#quote" data-tab="quote" data-i18n="nav.quote">طلب عرض سعر</a>
+                <a href="#changelog" data-tab="changelog" data-i18n="nav.changelog">التحسينات المنفذة</a>
+                <a href="#survey" data-tab="survey" data-i18n="nav.survey">الاستبيان</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-box">
+                    <span class="lang-icon" aria-hidden="true">🌐</span>
+                    <select id="langSelect" class="lang-select" aria-label="اختر اللغة">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="de">Deutsch</option>
+                    </select>
+                </div>
+                <button id="themeToggle" class="theme-btn" type="button" aria-label="تبديل المظهر" aria-pressed="false">🌙</button>
+            </div>
+        </div>
     </header>
 
-    <main class="container">
+    <main id="main" class="container">
+
         <!-- 1. الرئيسية -->
-        <section id="home" class="hero tab-section">
-            <div class="hero-content">
-                <span class="badge">تطبيق عملي UX/UI • بوابة التصدير المصرية</span>
-                <h1>نربط المنتجات المصرية عالية الجودة بالأسواق العالمية</h1>
-                <p>
-                    تأسست شركة <strong>النيل للتصدير الدولي</strong> لتكون جسراً موثوقاً بين المصانع والمزارع المصرية
-                    والمستوردين في أوروبا، الخليج، أمريكا، وأفريقيا. نلتزم بأعلى معايير الفرز والتعبئة والشحن المبرد
-                    والبحري والجوي، مع توفير تجربة رقمية سهلة وسريعة تمكّن العميل من تصفح القطاعات وطلب عرض سعر في أقل من دقيقة.
-                </p>
-                <div class="hero-actions">
-                    <a href="#" class="btn btn-primary tab-link" data-target="quote">اطلب عرض سعر الآن</a>
-                    <a href="#" class="btn btn-secondary tab-link" data-target="survey">شارك في الاستبيان</a>
+        <section id="home" class="tab-section">
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="badge" data-i18n="hero.badge">تطبيق عملي UX/UI • بوابة التصدير المصرية</span>
+                    <h1 data-i18n="hero.title">نربط المنتجات المصرية عالية الجودة بالأسواق العالمية</h1>
+                    <p data-i18n="hero.desc">
+                        شركة النيل للتصدير الدولي جسر موثوق بين المصانع والمزارع المصرية والمستوردين في أوروبا والخليج وأمريكا وأفريقيا،
+                        بأعلى معايير الفرز والتعبئة والشحن، وتجربة رقمية سريعة تمكّنك من طلب عرض سعر في أقل من دقيقة.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#quote" class="btn btn-primary" data-i18n="hero.ctaQuote">اطلب عرض سعر الآن</a>
+                        <a href="#survey" class="btn btn-secondary" data-i18n="hero.ctaSurvey">شارك في الاستبيان</a>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item"><strong>+25</strong><span data-i18n="stat.countries">دولة تصدير حول العالم</span></div>
+                        <div class="stat-item"><strong>+120</strong><span data-i18n="stat.shipments">شحنة وحاوية شهرياً</span></div>
+                        <div class="stat-item"><strong>98%</strong><span data-i18n="stat.satisfaction">نسبة رضا المستوردين</span></div>
+                        <div class="stat-item"><strong data-i18n="stat.hours">24 ساعة</strong><span data-i18n="stat.response">متوسط الرد على الطلبات</span></div>
+                    </div>
                 </div>
-                <div class="stats">
-                    <div class="stat-item"><strong>+25</strong><span>دولة تصدير حول العالم</span></div>
-                    <div class="stat-item"><strong>+120</strong><span>شحنة وحاوية شهرياً</span></div>
-                    <div class="stat-item"><strong>98%</strong><span>نسبة رضا المستوردين</span></div>
-                    <div class="stat-item"><strong>24 ساعة</strong><span>متوسط الرد على الطلبات</span></div>
+            </div>
+
+            <div class="steps">
+                <h2 class="section-title" data-i18n="steps.title">كيف نعمل؟</h2>
+                <p class="section-subtitle" data-i18n="steps.subtitle">ثلاث خطوات بسيطة من اختيار المنتج حتى وصول الشحنة.</p>
+                <div class="steps-grid">
+                    <div class="step">
+                        <h3 data-i18n="step1.t">اختر القطاع</h3>
+                        <p data-i18n="step1.d">تصفح قطاعات التصدير ومواصفات كل منتج وشهاداته المعتمدة.</p>
+                    </div>
+                    <div class="step">
+                        <h3 data-i18n="step2.t">اطلب عرض سعر</h3>
+                        <p data-i18n="step2.d">املأ أربعة حقول فقط وسيصلك عرض مفصل خلال 24 ساعة.</p>
+                    </div>
+                    <div class="step">
+                        <h3 data-i18n="step3.t">نشحن إلى ميناء الوصول</h3>
+                        <p data-i18n="step3.d">فرز وتعبئة وشحن مبرد أو بحري أو جوي حتى ميناء الوصول.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- 2. المنتجات -->
-        <section id="products" class="section tab-section hidden">
-            <h2 class="section-title">قطاعات التصدير الرئيسية ومواصفاتها</h2>
-            <p class="section-subtitle">
-                نختار منتجاتنا بعناية فائقة من أفضل المزارع والمصانع المعتمدة في مصر، ونخضع كل شحنة لفحص جودة صارم
-                قبل التحميل لضمان وصولها بحالة ممتازة وفق مواصفات بلد الاستيراد.
+        <section id="products" class="tab-section hidden">
+            <h2 class="section-title" data-i18n="products.title">قطاعات التصدير الرئيسية ومواصفاتها</h2>
+            <p class="section-subtitle" data-i18n="products.subtitle">
+                نختار منتجاتنا بعناية من أفضل المزارع والمصانع المعتمدة في مصر، ونفحص كل شحنة قبل التحميل
+                لضمان وصولها بحالة ممتازة وفق مواصفات بلد الاستيراد.
             </p>
             <div class="grid-3">
-                <div class="card">
-                    <div class="icon">🍊</div>
+                <article class="card card--agri">
+                    <div class="icon" aria-hidden="true">🍊</div>
                     <h3>المحاصيل الزراعية الطازجة</h3>
                     <p>
-                        نوفر موالح (برتقال فالنسيا، يوسفي، ليمون)، بطاطس تصديرية، عنب، ورمان طازج.
-                        يتم الفرز والتشميع في محطات معتمدة والتعبئة في كراتين تلسكوبية أو صناديق بلاستيكية
-                        مع شحن في حاويات مبردة (Reefer Containers) بدرجة حرارة مضبوطة طوال الرحلة.
+                        موالح (برتقال فالنسيا، يوسفي، ليمون)، بطاطس تصديرية، عنب، ورمان طازج. فرز وتشميع في محطات معتمدة،
+                        وتعبئة في كراتين تلسكوبية أو صناديق بلاستيكية، وشحن في حاويات مبردة (Reefer) بدرجة حرارة مضبوطة طوال الرحلة.
                     </p>
                     <p><strong>الشهادات:</strong> GlobalG.A.P • شهادة الصحة النباتية • ISO 22000</p>
                     <span class="tag">أوروبا • روسيا • الخليج العربي</span>
-                </div>
-                <div class="card">
-                    <div class="icon">🧵</div>
+                </article>
+                <article class="card card--textile">
+                    <div class="icon" aria-hidden="true">🧵</div>
                     <h3>المنسوجات والقطن المصري</h3>
                     <p>
-                        مفروشات فندقية، مناشف، وملايات، وملابس قطنية مصنوعة من القطن المصري طويل التيلة المعروف عالمياً
-                        بنعومته ومتانته. نوفر إمكانية التصنيع للغير (Private Label) وتغليف احترافي مخصص للتجار والسلاسل الكبرى.
+                        مفروشات فندقية ومناشف وملايات وملابس قطنية من القطن المصري طويل التيلة المعروف عالمياً بنعومته ومتانته.
+                        نوفر التصنيع للغير (Private Label) وتغليفاً احترافياً مخصصاً للتجار والسلاسل الكبرى.
                     </p>
                     <p><strong>الشهادات:</strong> OEKO-TEX Standard 100 • شهادة المنشأ المعتمدة</p>
                     <span class="tag">أمريكا الشمالية • الاتحاد الأوروبي</span>
-                </div>
-                <div class="card">
-                    <div class="icon">🥫</div>
+                </article>
+                <article class="card card--food">
+                    <div class="icon" aria-hidden="true">🥫</div>
                     <h3>الصناعات الغذائية المعلبة</h3>
                     <p>
-                        زيت زيتون بكر ممتاز، تمور سيوي ومجدول فاخرة، خضروات مجمدة، ومربى ومعلبات غذائية جاهزة للبيع المباشر
-                        أو للاستخدام الصناعي. تخضع جميع العبوات لاختبارات صلاحية وتغليف محكم يحافظ على الطعم والقيمة الغذائية.
+                        زيت زيتون بكر ممتاز، تمور سيوي ومجدول فاخرة، خضروات مجمدة، ومربى ومعلبات جاهزة للبيع المباشر
+                        أو للاستخدام الصناعي، مع اختبارات صلاحية وتغليف محكم يحافظ على الطعم والقيمة الغذائية.
                     </p>
-                    <p><strong>الشهادات:</strong> FDA • BRCGS • شهادة حلال • فحص الهيئة القومية لسلامة الغذاء</p>
+                    <p><strong>الشهادات:</strong> FDA • BRCGS • شهادة حلال • الهيئة القومية لسلامة الغذاء</p>
                     <span class="tag">آسيا • أفريقيا • الخليج</span>
-                </div>
+                </article>
             </div>
         </section>
 
         <!-- 3. طلب عرض سعر -->
-        <section id="quote" class="section box tab-section hidden">
-            <h2 class="section-title">طلب عرض سعر تصدير (Request a Quote)</h2>
-            <p class="section-subtitle">
-                املا البيانات التالية وسيقوم فريق المبيعات الدولية والتصدير بإعداد عرض سعر مفصل يشمل سعر الوحدة،
-                تكلفة الشحن التقريبية (FOB أو CIF)، ومدة التجهيز والشحن المتوقعة حتى ميناء الوصول.
+        <section id="quote" class="tab-section panel hidden">
+            <h2 class="section-title" data-i18n="quote.title">طلب عرض سعر تصدير (Request a Quote)</h2>
+            <p class="section-subtitle" data-i18n="quote.subtitle">
+                املأ البيانات التالية وسيعدّ فريق المبيعات الدولية عرض سعر مفصلاً يشمل سعر الوحدة وتكلفة الشحن التقريبية
+                (FOB أو CIF) ومدة التجهيز حتى ميناء الوصول.
             </p>
             <form id="quoteForm" class="form-grid">
                 <div>
-                    <label for="companyName">اسم الشركة / المستورد</label>
-                    <input type="text" id="companyName" placeholder="مثال: شركة النور للتجارة الدولية" required />
+                    <label for="companyName" data-i18n="quote.company">اسم الشركة / المستورد</label>
+                    <input type="text" id="companyName" name="company" autocomplete="organization" data-i18n-placeholder="quote.companyPh" placeholder="مثال: شركة النور للتجارة الدولية" required />
                 </div>
                 <div>
-                    <label for="productType">قطاع المنتج</label>
-                    <select id="productType" required>
-                        <option value="">اختر القطاع</option>
-                        <option value="المحاصيل الزراعية">المحاصيل الزراعية الطازجة</option>
-                        <option value="المنسوجات والقطن">المنسوجات والقطن المصري</option>
-                        <option value="الصناعات الغذائية">الصناعات الغذائية المعلبة</option>
+                    <label for="productType" data-i18n="quote.sector">قطاع المنتج</label>
+                    <select id="productType" name="sector" required>
+                        <option value="" data-i18n="quote.choose">اختر القطاع</option>
+                        <option value="المحاصيل الزراعية" data-i18n="quote.optAgri">المحاصيل الزراعية الطازجة</option>
+                        <option value="المنسوجات والقطن" data-i18n="quote.optTextile">المنسوجات والقطن المصري</option>
+                        <option value="الصناعات الغذائية" data-i18n="quote.optFood">الصناعات الغذائية المعلبة</option>
                     </select>
                 </div>
                 <div>
-                    <label for="destination">دولة وميناء الاستلام</label>
-                    <input type="text" id="destination" placeholder="مثال: ألمانيا - ميناء هامبورج" required />
+                    <label for="destination" data-i18n="quote.dest">دولة وميناء الاستلام</label>
+                    <input type="text" id="destination" name="destination" autocomplete="country-name" data-i18n-placeholder="quote.destPh" placeholder="مثال: ألمانيا - ميناء هامبورج" required />
                 </div>
                 <div>
-                    <label for="quantity">الكمية التقريبية (طن / حاوية)</label>
-                    <input type="text" id="quantity" placeholder="مثال: 2 حاوية 40 قدم مبردة" required />
+                    <label for="quantity" data-i18n="quote.qty">الكمية التقريبية (طن / حاوية)</label>
+                    <input type="text" id="quantity" name="quantity" data-i18n-placeholder="quote.qtyPh" placeholder="مثال: 2 حاوية 40 قدم مبردة" required />
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn btn-primary">إرسال طلب العرض</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="quote.submit">إرسال طلب العرض</button>
                 </div>
             </form>
-            <div id="quoteResult" class="alert success hidden"></div>
+            <div id="quoteResult" class="alert success hidden" role="status" aria-live="polite"></div>
         </section>
 
         <!-- 4. التحسينات المنفذة -->
-        <section id="changelog" class="section box tab-section hidden">
-            <h2 class="section-title">سجل التحسينات الفعلية المنفذة على الموقع</h2>
-            <p class="section-subtitle">
-                يوضح هذا السجل كيف تم تطبيق منهجية التحسين المستمر (PDCA) بشكل عملي داخل الموقع وليس كتعريفات نظرية فقط،
-                وذلك من خلال رصد الملاحظات أثناء الاختبار وتحويلها إلى تعديلات مباشرة في الكود والتصميم:
+        <section id="changelog" class="tab-section panel hidden">
+            <h2 class="section-title" data-i18n="changelog.title">سجل التحسينات الفعلية المنفذة على الموقع</h2>
+            <p class="section-subtitle" data-i18n="changelog.subtitle">
+                كيف طُبّقت منهجية التحسين المستمر (PDCA) عملياً: رصد الملاحظات أثناء الاختبار ثم تحويلها إلى تعديلات مباشرة في الكود والتصميم.
             </p>
             <ul class="changelog-list">
                 <li>
-                    <strong>الإصدار 1.1 — تحسين راحة العين (UI):</strong>
-                    لاحظنا أن تصفح الموقع لفترات طويلة في الإضاءة المنخفضة قد يرهق العين، فتمت إضافة زر تبديل
-                    <strong>الوضع الليلي / النهاري</strong> مع ألوان متباينة تحافظ على وضوح النصوص.
+                    <strong>الإصدار 1.1 — تحسين راحة العين (UI)</strong>
+                    تصفح الموقع لفترات طويلة في الإضاءة المنخفضة يرهق العين، فأضفنا زر تبديل <strong>الوضع الليلي / النهاري</strong> بألوان متباينة تحافظ على وضوح النصوص.
                 </li>
                 <li>
-                    <strong>الإصدار 1.2 — تبسيط نموذج طلب عرض السعر (UX):</strong>
-                    تم تقليص الحقول المطلوبة إلى 4 بيانات أساسية فقط لتقليل الوقت اللازم لتعبئة الطلب،
-                    مع إضافة رسالة تأكيد فورية تعرض ملخص الطلب للمستخدم.
+                    <strong>الإصدار 1.2 — تبسيط نموذج طلب عرض السعر (UX)</strong>
+                    قلّصنا الحقول المطلوبة إلى 4 بيانات أساسية لتقليل وقت التعبئة، مع رسالة تأكيد فورية تعرض ملخص الطلب.
                 </li>
                 <li>
-                    <strong>الإصدار 1.3 — فصل العرض وإزالة التشتيت (Navigation):</strong>
-                    بناءً على تجربة الاستخدام، كانت جميع الأقسام تظهر فوق بعضها في صفحة واحدة طويلة مما يسبب تشتيتاً للزائر؛
-                    لذلك تم تحويل القائمة العلوية إلى تبويبات تفاعلية تعرض محتوى القسم المختار فقط وتخفي الباقي فوراً.
+                    <strong>الإصدار 1.3 — فصل العرض وإزالة التشتيت (Navigation)</strong>
+                    كانت الأقسام تظهر فوق بعضها في صفحة طويلة مما يشتت الزائر، فحوّلنا القائمة إلى تبويبات تعرض القسم المختار فقط.
                 </li>
                 <li>
-                    <strong>الإصدار 1.4 — ربط الاستبيان لجمع البيانات (Check & Act):</strong>
-                    تم دمج رابط استبيان Google Forms مع استبيان داخلي يحسب عدد المشاركات ومتوسط تقييم سهولة الاستخدام تلقائياً،
-                    ليكون المقياس الأساسي للإصدارات القادمة.
+                    <strong>الإصدار 1.4 — ربط الاستبيان لجمع البيانات (Check &amp; Act)</strong>
+                    دمجنا رابط Google Forms مع استبيان داخلي يحسب عدد المشاركات ومتوسط سهولة الاستخدام تلقائياً، ليكون المقياس الأساسي للإصدارات القادمة.
+                </li>
+                <li>
+                    <strong>الإصدار 1.5 — تصميم متجاوب وهيكلة الملفات (UI + Code)</strong>
+                    إعادة تصميم بصرية كاملة تعمل بسلاسة على الموبايل والتابلت والكمبيوتر، وتقسيم الكود إلى ملفات CSS وJS منظمة، مع حفظ المظهر واللغة المختارة.
                 </li>
             </ul>
         </section>
 
         <!-- 5. الاستبيان -->
-        <section id="survey" class="section box tab-section hidden">
-            <h2 class="section-title">استبيان قياس تجربة المستخدم (UX Survey)</h2>
-            <p class="section-subtitle">
-                رأيك هو الأساس الذي نعتمد عليه في تطوير هذا الموقع. من خلال تقييمك لسهولة التنقل، وضوح الألوان، وسرعة طلب الخدمة،
-                نتمكن من اكتشاف أي نقاط تحتاج تحسين وتنفيذها في التحديث القادم. يمكنك تعبئة استبيان Google Forms الكامل
-                أو إرسال تقييم سريع مباشرة من هنا:
+        <section id="survey" class="tab-section panel hidden">
+            <h2 class="section-title" data-i18n="survey.title">استبيان قياس تجربة المستخدم (UX Survey)</h2>
+            <p class="section-subtitle" data-i18n="survey.subtitle">
+                رأيك أساس تطوير هذا الموقع. قيّم سهولة التنقل ووضوح الألوان وسرعة طلب الخدمة لنحسّنها في التحديث القادم.
+                يمكنك تعبئة استبيان Google Forms الكامل أو إرسال تقييم سريع من هنا.
             </p>
 
             <div class="external-survey">
-                <a href="https://forms.gle/qkB7sHwNVfTEjBns5" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://forms.gle/qkB7sHwNVfTEjBns5" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="survey.external">
                     فتح استبيان Google Forms
                 </a>
             </div>
 
             <form id="surveyForm" class="form-stack">
                 <div>
-                    <label>1. ما مدى سهولة التنقل بين أقسام الموقع بعد فصلها في تبويبات؟</label>
+                    <label for="easeRating">1. ما مدى سهولة التنقل بين أقسام الموقع بعد فصلها في تبويبات؟</label>
                     <select id="easeRating" required>
                         <option value="">اختر التقييم</option>
                         <option value="5">ممتازة وسهلة جداً (5/5)</option>
@@ -187,7 +230,7 @@
                     </select>
                 </div>
                 <div>
-                    <label>2. هل الألوان وتنسيق الأزرار والخطوط واضح ومريح للعين؟</label>
+                    <label for="uiRating">2. هل الألوان وتنسيق الأزرار والخطوط واضح ومريح للعين؟</label>
                     <select id="uiRating" required>
                         <option value="">اختر التقييم</option>
                         <option value="واضح جداً">واضح جداً</option>
@@ -196,8 +239,8 @@
                     </select>
                 </div>
                 <div>
-                    <label>3. ما اقتراحك العملي لتحسين الموقع في الإصدار القادم؟</label>
-                    <textarea id="suggestion" rows="3" placeholder="مثال: إضافة قائمة أسعار تقريبية أو دعم اللغة الإنجليزية..."></textarea>
+                    <label for="suggestion">3. ما اقتراحك العملي لتحسين الموقع في الإصدار القادم؟</label>
+                    <textarea id="suggestion" rows="3" placeholder="مثال: إضافة قائمة أسعار تقريبية..."></textarea>
                 </div>
                 <button type="submit" class="btn btn-primary">إرسال التقييم</button>
             </form>
@@ -206,14 +249,16 @@
                 <div><strong>عدد المشاركات:</strong> <span id="totalVotes">0</span></div>
                 <div><strong>متوسط سهولة الاستخدام:</strong> <span id="avgScore">0</span> / 5</div>
             </div>
-            <div id="surveyResult" class="alert success hidden"></div>
+            <div id="surveyResult" class="alert success hidden" role="status" aria-live="polite"></div>
         </section>
     </main>
 
-    <footer>
-        <p>مشروع تصميم تجربة المستخدم UX/UI وتطبيق التحسين المستمر — النيل للتصدير الدولي © 2026</p>
+    <footer class="site-footer">
+        <p data-i18n="footer">مشروع تصميم تجربة المستخدم UX/UI وتطبيق التحسين المستمر — النيل للتصدير الدولي © 2026</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="js/tabs.js" defer></script>
+    <script src="js/forms.js" defer></script>
+    <script src="js/i18n.js" defer></script>
 </body>
 </html>
