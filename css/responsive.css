@@ -61,7 +61,7 @@
         display: none;
     }
 
-    .lang-select {
+    .lang-box .lang-select {
         max-width: 76px;
         font-size: 12px;
     }

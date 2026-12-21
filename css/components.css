@@ -60,17 +60,27 @@
     line-height: 1;
 }
 
-.lang-select {
+/* Selectors are doubled-up on purpose: they must beat the global select:focus / select:hover styles */
+.lang-box .lang-select,
+.lang-box .lang-select:hover,
+.lang-box .lang-select:focus {
     width: auto;
+    min-height: 0;
     max-width: 118px;
     padding: 0;
     border: none;
     outline: none;
+    box-shadow: none;
     background: transparent;
     color: #fff;
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
+}
+
+.lang-box:focus-within {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201, 162, 75, 0.35);
 }
 
     .lang-select option {
