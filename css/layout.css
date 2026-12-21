@@ -98,6 +98,7 @@
 }
 
 .grid-3 {
+    align-items: start;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
     gap: var(--space-5);

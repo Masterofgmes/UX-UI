@@ -106,33 +106,60 @@
             </p>
             <div class="grid-3">
                 <article class="card card--agri">
-                    <div class="icon" aria-hidden="true">🍊</div>
-                    <h3 data-i18n="p1.t">المحاصيل الزراعية الطازجة</h3>
-                    <p data-i18n="p1.d">
+                    <h3 class="card-heading">
+                        <button class="card-toggle" type="button" aria-expanded="false" aria-controls="p1-details">
+                            <span class="icon" aria-hidden="true">🍊</span>
+                            <span class="card-title" data-i18n="p1.t">المحاصيل الزراعية الطازجة</span>
+                            <span class="card-hint"><span data-i18n="p.hint">اضغط لعرض التفاصيل</span><span class="chevron" aria-hidden="true"></span></span>
+                        </button>
+                    </h3>
+                    <div class="card-details" id="p1-details">
+                        <div class="card-details-inner">
+                            <p data-i18n="p1.d">
                         موالح (برتقال فالنسيا، يوسفي، ليمون)، بطاطس تصديرية، عنب، ورمان طازج. فرز وتشميع في محطات معتمدة،
                         وتعبئة في كراتين تلسكوبية أو صناديق بلاستيكية، وشحن في حاويات مبردة (Reefer) بدرجة حرارة مضبوطة طوال الرحلة.
                     </p>
-                    <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p1.certs">GlobalG.A.P • شهادة الصحة النباتية • ISO 22000</span></p>
+                            <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p1.certs">GlobalG.A.P • شهادة الصحة النباتية • ISO 22000</span></p>
+                        </div>
+                    </div>
                     <span class="tag" data-i18n="p1.tag">أوروبا • روسيا • الخليج العربي</span>
                 </article>
                 <article class="card card--textile">
-                    <div class="icon" aria-hidden="true">🧵</div>
-                    <h3 data-i18n="p2.t">المنسوجات والقطن المصري</h3>
-                    <p data-i18n="p2.d">
+                    <h3 class="card-heading">
+                        <button class="card-toggle" type="button" aria-expanded="false" aria-controls="p2-details">
+                            <span class="icon" aria-hidden="true">🧵</span>
+                            <span class="card-title" data-i18n="p2.t">المنسوجات والقطن المصري</span>
+                            <span class="card-hint"><span data-i18n="p.hint">اضغط لعرض التفاصيل</span><span class="chevron" aria-hidden="true"></span></span>
+                        </button>
+                    </h3>
+                    <div class="card-details" id="p2-details">
+                        <div class="card-details-inner">
+                            <p data-i18n="p2.d">
                         مفروشات فندقية ومناشف وملايات وملابس قطنية من القطن المصري طويل التيلة المعروف عالمياً بنعومته ومتانته.
                         نوفر التصنيع للغير (Private Label) وتغليفاً احترافياً مخصصاً للتجار والسلاسل الكبرى.
                     </p>
-                    <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p2.certs">OEKO-TEX Standard 100 • شهادة المنشأ المعتمدة</span></p>
+                            <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p2.certs">OEKO-TEX Standard 100 • شهادة المنشأ المعتمدة</span></p>
+                        </div>
+                    </div>
                     <span class="tag" data-i18n="p2.tag">أمريكا الشمالية • الاتحاد الأوروبي</span>
                 </article>
                 <article class="card card--food">
-                    <div class="icon" aria-hidden="true">🥫</div>
-                    <h3 data-i18n="p3.t">الصناعات الغذائية المعلبة</h3>
-                    <p data-i18n="p3.d">
+                    <h3 class="card-heading">
+                        <button class="card-toggle" type="button" aria-expanded="false" aria-controls="p3-details">
+                            <span class="icon" aria-hidden="true">🥫</span>
+                            <span class="card-title" data-i18n="p3.t">الصناعات الغذائية المعلبة</span>
+                            <span class="card-hint"><span data-i18n="p.hint">اضغط لعرض التفاصيل</span><span class="chevron" aria-hidden="true"></span></span>
+                        </button>
+                    </h3>
+                    <div class="card-details" id="p3-details">
+                        <div class="card-details-inner">
+                            <p data-i18n="p3.d">
                         زيت زيتون بكر ممتاز، تمور سيوي ومجدول فاخرة، خضروات مجمدة، ومربى ومعلبات جاهزة للبيع المباشر
                         أو للاستخدام الصناعي، مع اختبارات صلاحية وتغليف محكم يحافظ على الطعم والقيمة الغذائية.
                     </p>
-                    <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p3.certs">FDA • BRCGS • شهادة حلال • الهيئة القومية لسلامة الغذاء</span></p>
+                            <p><strong data-i18n="p.cert">الشهادات:</strong> <span data-i18n="p3.certs">FDA • BRCGS • شهادة حلال • الهيئة القومية لسلامة الغذاء</span></p>
+                        </div>
+                    </div>
                     <span class="tag" data-i18n="p3.tag">آسيا • أفريقيا • الخليج</span>
                 </article>
             </div>
@@ -258,6 +285,7 @@
     </footer>
 
     <script src="js/tabs.js" defer></script>
+    <script src="js/cards.js" defer></script>
     <script src="js/forms.js" defer></script>
     <script src="js/i18n.js" defer></script>
 </body>

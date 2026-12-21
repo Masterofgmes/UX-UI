@@ -90,6 +90,7 @@
             "m.clarity": "Design clarity",
             "m.note": "Your note",
             "m.none": "No additional notes",
+            "p.hint": "Tap to view details",
             "footer": "UX/UI design & continuous improvement project — Nile International Export © 2026"
         },
         fr: {
@@ -159,6 +160,7 @@
             "m.clarity": "Clarté du design",
             "m.note": "Votre remarque",
             "m.none": "Aucune remarque supplémentaire",
+            "p.hint": "Appuyez pour voir les détails",
             "footer": "Projet de conception UX/UI et d'amélioration continue — Nile International Export © 2026"
         },
         de: {
@@ -228,6 +230,7 @@
             "m.clarity": "Klarheit des Designs",
             "m.note": "Ihre Anmerkung",
             "m.none": "Keine weiteren Anmerkungen",
+            "p.hint": "Tippen für Details",
             "footer": "UX/UI-Design- und Verbesserungsprojekt — Nile International Export © 2026"
         }
     };
